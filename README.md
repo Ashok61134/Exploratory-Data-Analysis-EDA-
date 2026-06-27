@@ -1,0 +1,1 @@
+The Exploratory Data Analysis (EDA) analyzes mutual fund data to identify trends and insights. It includes NAV trends, AUM growth, SIP inflows, investor demographics, geographic distribution, folio growth, sector allocation, and fund return correlations. The final notebook contains 15+ charts, business insights, and exported PNG reports.
